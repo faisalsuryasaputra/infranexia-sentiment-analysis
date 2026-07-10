@@ -35,7 +35,7 @@ Proyek ini dibangun di lingkungan **Google Colab** menggunakan ekosistem Python:
 
 1.  *Clone repository* ini ke dalam *workspace* Anda:
     ```bash
-    git clone [https://github.com/USERNAME_ANDA/NAMA_REPOSITORY.git](https://github.com/USERNAME_ANDA/NAMA_REPOSITORY.git)
+    git clone https://github.com/faisalsuryasaputra/infranexia-sentiment-analysis.git
     ```
 2.  Buka *file* `.ipynb` menggunakan Google Colab.
 3.  Jalankan *Cell* pertama untuk menginstal seluruh dependensi:
